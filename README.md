@@ -2,12 +2,12 @@
 
 ## 👨‍💻 About Me
 
-Software Developer with **19 years** of professional experience across desktop, mobile, and web platforms. Specialized in **Web & Frontend Development** since 2015.
+Software developer with **20 years** of professional experience — starting with Flash/ActionScript and mobile platforms, then specialising in modern web technologies from 2015 onward. Extensive background in React and Angular ecosystems across enterprise ERP systems, product-focused platforms, and SEO/performance-driven web projects.
 
-- 🚀 **9+ years** of modern web application development
-- 👥 Proven leadership: managed teams of **9-40 developers** across multiple projects
-- 💡 Passionate about creating **user-centric** software with real value
+- 👥 Led frontend teams ranging from **3 to 30+ developers**; experienced in technical architecture, code standards, and cross-functional collaboration
+- 💡 Passionate about building **empathetic software experiences** — products that leave users with a sense of fulfillment and respect, shaped through close collaboration with designers, product managers, and direct user feedback
 - 🎯 Expert in **React, TypeScript, Next.js**, and **Angular**
+- 🔬 Currently building **[Helix](https://github.com/offwork/helix)** — an open-source TypeScript reimplementation of ProseMirror's document model, developed with strict TDD in an Nx monorepo
 - 🤝 Strong believer in collaboration, mentoring, and continuous learning
 
 ---
@@ -26,11 +26,14 @@ Software Developer with **19 years** of professional experience across desktop, 
 ![Angular](https://img.shields.io/badge/-Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white)
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![NestJS](https://img.shields.io/badge/-NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Electron](https://img.shields.io/badge/-Electron-47848F?style=flat-square&logo=electron&logoColor=white)
 
 ### State Management
 ![Redux](https://img.shields.io/badge/-Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
 ![RxJS](https://img.shields.io/badge/-RxJS-B7178C?style=flat-square&logo=reactivex&logoColor=white)
 ![Zustand](https://img.shields.io/badge/-Zustand-000000?style=flat-square&logo=react&logoColor=white)
+![React Query](https://img.shields.io/badge/-React_Query-FF4154?style=flat-square&logo=react-query&logoColor=white)
 
 ### Styling & UI
 ![TailwindCSS](https://img.shields.io/badge/-TailwindCSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
@@ -39,7 +42,9 @@ Software Developer with **19 years** of professional experience across desktop, 
 
 ### Testing & Tools
 ![Jest](https://img.shields.io/badge/-Jest-C21325?style=flat-square&logo=jest&logoColor=white)
+![Vitest](https://img.shields.io/badge/-Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
 ![Cypress](https://img.shields.io/badge/-Cypress-17202C?style=flat-square&logo=cypress&logoColor=white)
+![Nx](https://img.shields.io/badge/-Nx-143055?style=flat-square&logo=nx&logoColor=white)
 ![Webpack](https://img.shields.io/badge/-Webpack-8DD6F9?style=flat-square&logo=webpack&logoColor=black)
 ![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -49,6 +54,17 @@ Software Developer with **19 years** of professional experience across desktop, 
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+
+### Currently Exploring
+![Elixir](https://img.shields.io/badge/-Elixir-4B275F?style=flat-square&logo=elixir&logoColor=white)
+![Phoenix](https://img.shields.io/badge/-Phoenix-FD4F00?style=flat-square&logo=phoenixframework&logoColor=white)
+
+---
+
+## 🚀 Open Source
+
+### [Helix](https://github.com/offwork/helix)
+Open-source TypeScript reimplementation of ProseMirror's document model. Built in an Nx monorepo with strict TDD methodology and Domain-Driven Design principles.
 
 ---
 
@@ -72,7 +88,6 @@ Software Developer with **19 years** of professional experience across desktop, 
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/offwork)
 
 📍 **Location:** Istanbul, Turkey  
-💼 **Currently:** Senior Frontend Developer at Financialhouse  
 🌱 **Always learning:** New technologies and best practices
 
 ---
