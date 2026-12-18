@@ -15,32 +15,28 @@ jobs:
         with:
           persist-credentials: true
 
-      - name: Generate profile stats SVGs
+      - name: Generate profile stats SVG
         uses: lowlighter/metrics@latest
         with:
           filename: assets/github-metrics.svg
           token: ${{ secrets.GITHUB_TOKEN }}
-          base: ""
+          base: header, repositories
           config_timezone: Europe/Istanbul
           plugin_languages: yes
           plugin_lines: yes
           plugin_followup: no
           plugin_isocalendar: yes
+          plugins_errors_fatal: yes
 
       - name: Commit updated SVG
         run: |
           mkdir -p assets
-          ls -la assets
-          git status --short
-          if [ ! -f assets/github-metrics.svg ]; then
-            echo "HATA: assets/github-metrics.svg uretilmedi. Ustteki 'Generate profile stats SVGs' logundaki warning/error satirini kontrol et."
-            exit 1
-          fi
+          test -s assets/github-metrics.svg
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/github-metrics.svg
           if git diff --cached --quiet; then
-            echo "Degisiklik yok, commit atlandi."
+            echo "No changes to commit."
             exit 0
           fi
           git commit -m "chore: update GitHub profile metrics SVG"
