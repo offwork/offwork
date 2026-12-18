@@ -36,6 +36,9 @@ jobs:
 
       - name: Commit updated SVG
         run: |
+          pwd
+          ls -la
+          find . -maxdepth 3 -name "*.svg"
           mkdir -p assets
           test -s assets/github-metrics.svg
           grep -q "<svg" assets/github-metrics.svg
