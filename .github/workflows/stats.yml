@@ -1,8 +1,6 @@
 name: Update GitHub Stats
 
 on:
-  schedule:
-    - cron: "0 3 * * *" # Her gün 03:00 UTC
   workflow_dispatch:
 
 permissions:
@@ -14,6 +12,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          persist-credentials: true
 
       - name: Generate profile stats SVGs
         uses: lowlighter/metrics@latest
@@ -29,12 +29,19 @@ jobs:
 
       - name: Commit updated SVG
         run: |
+          mkdir -p assets
+          ls -la assets
+          git status --short
+          if [ ! -f assets/github-metrics.svg ]; then
+            echo "HATA: assets/github-metrics.svg uretilmedi. Ustteki 'Generate profile stats SVGs' logundaki warning/error satirini kontrol et."
+            exit 1
+          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet assets/github-metrics.svg; then
-            echo "No changes to commit."
+          git add assets/github-metrics.svg
+          if git diff --cached --quiet; then
+            echo "Degisiklik yok, commit atlandi."
             exit 0
           fi
-          git add assets/github-metrics.svg
           git commit -m "chore: update GitHub profile metrics SVG"
           git push
